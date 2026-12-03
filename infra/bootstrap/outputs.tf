@@ -3,16 +3,6 @@ output "s3_bucket_name" {
   description = "S3 bucket name for app file attachments - set as S3_BUCKET in Coolify"
 }
 
-output "s3_access_key_id_ssm" {
-  value       = aws_ssm_parameter.s3_access_key_id.name
-  description = "SSM param holding AWS_ACCESS_KEY_ID for the app IAM user"
-}
-
-output "s3_secret_access_key_ssm" {
-  value       = aws_ssm_parameter.s3_secret_access_key.name
-  description = "SSM param holding AWS_SECRET_ACCESS_KEY for the app IAM user"
-}
-
 output "carenote_ec2_public_ip" {
   value       = data.aws_instance.carenote.public_ip
   description = "Public IP of the existing CareNote EC2 to use for Doxxa DNS"
